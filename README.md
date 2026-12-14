@@ -1,49 +1,55 @@
-### Ishat Varshney
+<div align="center">
 
-Computer Science @ **IIT Jodhpur** (`'28`) · Building **ML Systems** & **Backend Infrastructure**
+# Ishat Varshney
 
-[Email](mailto:ishatvarshney@gmail.com) · [GitHub](https://github.com/IshatV412)<!-- · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [LeetCode](YOUR_LEETCODE_URL) -->
+**CS @ IIT Jodhpur (`'28`) · ML Systems · Backend Infrastructure · Open Source**
+
+[![Email](https://img.shields.io/badge/Email-ishatvarshney%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:ishatvarshney@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-IshatV412-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/IshatV412)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ishatv-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishatv/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-18181b?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ishatv.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-IshatV-18181b?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/IshatV/)
+
+</div>
 
 ---
 
-#### Now
+### Currently
 
-- Exploring **ML Systems** — distributed training, inference optimization, and low-latency model serving
+- Exploring **ML Systems** — distributed training, inference optimization, and low-latency serving
 - Getting into **Open Source** — reading codebases, contributing fixes, and building in the open
-- Studying Computer Science & Engineering at **IIT Jodhpur** (`CGPA 8.72`) and mentoring at **RAID**
+- Previously **ML Engineer Intern @ SEESEC** *(AWS Bedrock, GPU image pipelines)* & **Inter-IIT 14.0 @ Observe.AI** *(RAG & evals)*
 
 ---
 
-#### Selected Work
+### Stack
 
-| What | Impact | Stack |
-| :--- | :--- | :--- |
-| **NL2Mongo** · *Metafusion Collab* | Natural-language to MongoDB queries; **78% → 94%** accuracy, **< 500 ms** on CPU, **10%** tuned params | `SFT` `LoRA` `DPO` `PPO` |
-| **SEESEC** · *ML Engineer Intern* | Virtual try-on with AWS Bedrock & Nova Canvas; **92%** garment preservation, **2.5x** GPU throughput | `AWS Bedrock` `PyTorch` `GPUs` |
-| **Observe.AI** · *Inter-IIT 14.0* | Evidence-backed QA over **19.6K** support transcripts; **8.85/10** across 20+ eval metrics | `RAG` `NLP` `Eval Pipelines` |
-| **Beacon** · *Mentorship Platform* | Graph + RAG matching for **200+** concurrent users; **-65%** search latency, **40–60%** fewer AI calls | `Django` `Neo4j` `Pinecone` `React` |
-| **StreamGuard** · *Live Moderation* | Real-time harmful text detection across 6 categories; **5 ms** batches with adaptive 3-model ensemble | `Kafka` `River` `DistilBERT` `E5` |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,go,bash,pytorch,django,fastapi,kafka,redis,docker,postgres,mongodb,aws,linux" alt="Tech Stack" />
+</p>
 
 ---
 
-#### Milestones
+### Links
 
-- **1st Place** — *OTAKU AI DOJO Kaggle Competition* (`93K+` images, `630` categories, `6` unseen art styles)
-- **8th / 23 IITs** — *Inter-IIT Tech Meet 14.0* (Observe.AI problem statement)
-- **3rd Place** — *Insomniacs Hackathon* (Beacon)
-- **Leadership** — Core Team Member at *RAID* (AI/Data club) · Assistant Head of *Prakriti* at Ignus, IIT Jodhpur
+<p align="center">
+  <a href="https://github.com/vichitrarora/Warp-Metafusion-NL2MONGODB">
+    <img src="https://img.shields.io/badge/Metafusion-NL2MongoDB-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Metafusion" />
+  </a>
+  <a href="https://github.com/IshatV412/dbworkbench">
+    <img src="https://img.shields.io/badge/dbworkbench-SQL_Version_Control-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="dbworkbench" />
+  </a>
+  <a href="https://github.com/JaineelVora08/Beacon">
+    <img src="https://img.shields.io/badge/Beacon-Mentorship_Platform-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Beacon" />
+  </a>
+  <a href="https://github.com/vichitrarora/conversation_intelligence">
+    <img src="https://img.shields.io/badge/Observe.AI-Causal_QA-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Observe.AI" />
+  </a>
+</p>
 
 ---
 
-#### Toolbox
-
-```text
-Languages    Python · C/C++ · Go · SQL · Bash
-ML / AI      PyTorch · DDP · LoRA / QLoRA · SFT / DPO / PPO · Hybrid RAG · Vector Search
-Systems      FastAPI · Django · Apache Kafka · Redis · Docker · Linux · AWS (Bedrock, S3, Lambda)
-Data         PostgreSQL (pgvector) · Neo4j · MongoDB · Pinecone · FAISS
-```
-
----
-
-<sub>Open to collaborating on ML systems, inference tooling, and open-source projects.</sub>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IshatV412&show_icons=true&theme=transparent&hide_border=true&title_color=60a5fa&icon_color=60a5fa" alt="GitHub Stats" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshatV412&layout=compact&theme=transparent&hide_border=true&title_color=60a5fa" alt="Top Languages" height="160" />
+</p>
